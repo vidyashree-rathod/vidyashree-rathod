@@ -1,5 +1,5 @@
 # 💫 About Me:
-Vidyashree-Rathod<br>CSE'28 | Undergrad<br>Codes
+Vidyashree-Rathod<br>CSE'28 | Undergrad
 
 
 ## 🌐 Socials:
